@@ -1,2 +1,4 @@
-# m0a-python-target
-Disposable Python target for the Jōnin M0a live run
+# M0a Python target
+
+`double(n)` returns twice the given integer. Install the test dependency with
+`pip install -r requirements.txt`, then run `pytest`.
